@@ -1,0 +1,173 @@
+:root{
+  --font-family: "Open Sans", sans-serif;
+  --h1: bold 36px var(--font-family);
+  --h2: bold 32px var(--font-family);
+  --h3: bold 28px var(--font-family); 
+  --headline: bold 16px var(--font-family); 
+  --paragraph: regular 16px var(--font-family); 
+  --subtitle: italic 16px var(--font-family); 
+}
+
+
+
+img{
+  border-radius: 28px;
+}
+
+body{
+  padding: 12%;
+  display: flex;
+  align-items: center;
+}
+
+#p-descricao{
+  font: var(--subtitle);
+  color:#696969;
+}
+
+#p-titulo{
+     font: var(--headline);
+     color: #E1624F;
+     margin-bottom: 1px;
+}
+
+#p-viagem, #p-amantes, #li-familia{
+  color: #E1624F;
+  font-weight: bold;
+}
+
+#introducao img{
+    margin-top: 40px;
+    width: 100%;
+    height: auto;
+}
+#descubra img{
+  margin-top: 64px;
+  margin-bottom: 20px;
+  width: 100%;
+  max-width: 1680px;
+  max-height: 525px;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+}
+
+#introducao{
+  text-align: center;
+}
+#h1-haedong{
+  font: var(--h1);
+}
+#p-texto-descubra{
+  font: var(--paragraph);
+  margin-top: 8px;
+}
+
+#h1-descubra{
+  font: var(--h1);
+  margin-top: 1px;
+  margin-bottom: 1px;
+}
+
+#haedong img{
+  margin-top: 64px;
+  margin-bottom: 20px;
+  width: 100%;
+  max-width: 1680px;
+  max-height: 525px;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+}
+
+#ul-historia{
+  margin-top: 0px;
+  padding-left: 15px;
+}
+
+#id-bom-para{
+  margin-bottom: 0px;
+}
+
+#p-haedong{
+  font:var(--paragraph);
+  margin-top: 0px;
+}
+
+#haedong h1{
+  margin-bottom: 0px;
+}
+
+#haedong img{
+  margin-top: 48px;
+  margin-bottom: 20px;
+}
+#beomeo h1{
+  font:var(--h1);
+  margin-bottom: 0px;
+}
+#beomeo p{
+  font:var(--paragraph);
+  margin-top: 0px;
+}
+#beomeo img{
+  margin-top: 48px;
+  margin-bottom: 20px;
+  width: 100%;
+  max-width: 1680px;
+  max-height: 525px;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+}
+
+ul li span{
+  color: #0C51A7;
+}
+
+ul li #Casais{
+  color: #591B98;
+}
+
+ul li #familias{
+  color: #E5245E;
+}
+
+ul li #orcamento{
+  color: #E95E10;
+}
+
+#h1-yongdusan{
+  font:var(--h1);
+  margin-bottom: 4px;
+}
+
+#p-yongdusan{
+  font:var(--paragraph);
+  margin-top: 0px;
+}
+
+#ul-yougdusan{
+  margin-top: 0px;
+  padding-left:15px
+}
+
+#p-rodape{  
+  font:var(--paragraph);
+  margin-top: 80px;
+}
+
+#id-bom-para{
+  font-weight: bold;
+
+}
+
+#p-rodape{
+  text-align: center;
+}
+
+ #id-Rocketseat{
+  font:var(--paragraph);
+  text-align: center;
+  margin-top: 65px;
+ } 
